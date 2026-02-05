@@ -1,0 +1,29 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "description": "NoFeeSwap is an Automated Market Making (AMM) protocol that introduces customizable liquidity curves with protocol-level security. This architecture enables zero spread between buy and sell marginal prices while ensuring that liquidity grows after every swap. This combination translates to higher trading activity, even during minor market price fluctuations, and drives greater profitability for liquidity providers (LPs).",
+  "main": "hardhat.config.js",
+  "directories": {
+    "doc": "docs",
+    "lib": "lib",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NoFeeSwap/core.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NoFeeSwap/core/issues"
+  },
+  "homepage": "https://github.com/NoFeeSwap/core#readme",
+  "devDependencies": {
+    "hardhat": "^3.1.6"
+  },
+  "type": "module"
+}
