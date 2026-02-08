@@ -1,0 +1,5 @@
+testMode: assertion
+corpusDir: corpus
+prefix: test
+seqLen: 100
+testLimit: 100000

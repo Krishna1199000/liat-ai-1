@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Solidity / Hardhat / Foundry
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+out/
+build/
+
+# Echidna / Crytic
+corpus/
+corpus-q2/
+crytic-export/
+echidna.yaml.bak
+
+# Misc
+.DS_Store
+.env
+.idea/
+.vscode/
+tmp/
